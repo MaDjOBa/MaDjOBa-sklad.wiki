@@ -1,2 +1,2 @@
 ## Группа: ИП-811
-##[Якубович Андрей](https://github.com/MaDjOBa) [Красиков Даниил](https://github.com/0new1de)Выполнили: Якубович Андрей и Красиков Даниил
+## Выполнили: [Якубович Андрей](https://github.com/MaDjOBa) и [Красиков Даниил](https://github.com/0new1de)
